@@ -1,0 +1,90 @@
+@startuml
+
+title Diagrama de Arquitectura / Componentes - Sistema SACQ
+
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam linetype ortho
+
+actor Usuario
+
+package "Capa de aplicación C++" {
+    component "main.exe\nmain.cpp" as Main
+    component "GestorQuejas" as Gestor
+    component "AdaptadorPython" as Adaptador
+    component "Logger" as Logger
+}
+
+package "Capa de análisis Python" {
+    component "analizar_queja.py\nClasificación por reglas" as Reglas
+    component "analizar_modelo.py\nModelo Scikit-learn" as Modelo
+    component "analizar_csv.py\nAnálisis de dataset" as CSV
+    component "entrenar_modelo.py\nEntrenamiento" as Entrenamiento
+    component "comparar_reglas_modelo.py\nComparación" as Comparacion
+}
+
+folder "Dataset CSV" as CarpetaDataset {
+    artifact "quejas_servicios_publicos.csv" as ArchivoDataset
+}
+
+folder "Modelos entrenados" as CarpetaModelos {
+    artifact "modelo_categoria.pkl" as ModeloCategoria
+    artifact "modelo_sentimiento.pkl" as ModeloSentimiento
+    artifact "modelo_urgencia.pkl" as ModeloUrgencia
+    artifact "modelo_area.pkl" as ModeloArea
+}
+
+folder "Resultados" as CarpetaResultados {
+    artifact "entrada_python.txt" as Entrada
+    artifact "salida_python.txt" as SalidaReglas
+    artifact "salida_modelo.txt" as SalidaModelo
+    artifact "historial_quejas.txt" as Historial
+    artifact "system.log" as Log
+    artifact "reporte_csv.txt" as ReporteCSV
+    artifact "reporte_modelo.txt" as ReporteModelo
+    artifact "reporte_comparacion.txt" as ReporteComparacion
+}
+
+Usuario --> Main : ingresa quejas\ny selecciona opciones
+
+Main --> Gestor : administra quejas
+Main --> Adaptador : solicita análisis
+Main --> Logger : registra eventos
+
+Gestor --> Historial : guarda resultados
+Logger --> Log : escribe eventos
+
+Adaptador --> Entrada : escribe comentario
+Adaptador --> Reglas : ejecuta análisis por reglas
+Adaptador --> Modelo : ejecuta análisis con modelo
+Adaptador --> CSV : ejecuta análisis CSV
+Adaptador --> Entrenamiento : ejecuta entrenamiento
+Adaptador --> Comparacion : ejecuta comparación
+
+Reglas --> SalidaReglas : genera resultado
+Modelo --> SalidaModelo : genera resultado
+
+CSV --> ArchivoDataset : lee datos
+CSV --> ReporteCSV : genera reporte
+
+Entrenamiento --> ArchivoDataset : lee comentarios
+Entrenamiento --> ModeloCategoria : guarda modelo
+Entrenamiento --> ModeloSentimiento : guarda modelo
+Entrenamiento --> ModeloUrgencia : guarda modelo
+Entrenamiento --> ModeloArea : guarda modelo
+Entrenamiento --> ReporteModelo : genera reporte
+
+Comparacion --> ArchivoDataset : lee etiquetas reales
+Comparacion --> Reglas : compara reglas
+Comparacion --> Modelo : compara modelo
+Comparacion --> ReporteComparacion : genera reporte
+
+Modelo --> ModeloCategoria : carga modelo
+Modelo --> ModeloSentimiento : carga modelo
+Modelo --> ModeloUrgencia : carga modelo
+Modelo --> ModeloArea : carga modelo
+
+SalidaReglas --> Main : resultado por reglas
+SalidaModelo --> Main : resultado del modelo
+
+@enduml

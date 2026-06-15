@@ -1,0 +1,102 @@
+@startuml
+
+title Diagrama de Actividades - Sistema SACQ
+
+skinparam shadowing false
+skinparam activity {
+    BackgroundColor White
+    BorderColor Black
+}
+
+start
+
+:Mostrar menú principal;
+
+:Usuario selecciona una opción;
+
+if (¿Opción seleccionada?) then (1. Analizar por reglas)
+    :Ingresar comentario ciudadano;
+    :Validar que el comentario no esté vacío;
+    
+    if (¿Comentario válido?) then (Sí)
+        :C++ guarda comentario en entrada_python.txt;
+        :C++ ejecuta analizar_queja.py;
+        :Python clasifica usando reglas;
+        :Python genera salida_python.txt;
+        :C++ lee salida_python.txt;
+        :Mostrar categoría, sentimiento, urgencia, área y recomendación;
+        :Guardar historial_quejas.txt;
+        :Registrar evento en system.log;
+    else (No)
+        :Mostrar error de comentario vacío;
+        :Registrar error en system.log;
+    endif
+
+elseif (2. Mostrar historial)
+    :Leer quejas registradas en memoria;
+    :Mostrar historial de la ejecución;
+
+elseif (3. Analizar dataset CSV)
+    :C++ ejecuta analizar_csv.py;
+    :Python lee quejas_servicios_publicos.csv;
+    :Python clasifica las 50 quejas;
+    :Python genera reporte_csv.txt;
+    :Mostrar mensaje de reporte generado;
+    :Registrar evento en system.log;
+
+elseif (4. Analizar con modelo Scikit-learn)
+    :Ingresar comentario ciudadano;
+    :Validar que el comentario no esté vacío;
+    
+    if (¿Comentario válido?) then (Sí)
+        :C++ guarda comentario en entrada_python.txt;
+        :C++ ejecuta analizar_modelo.py;
+        :Python carga modelos .pkl;
+        :Python predice categoría, sentimiento, urgencia y área;
+        :Python genera salida_modelo.txt;
+        :C++ lee salida_modelo.txt;
+        :Mostrar resultado del modelo;
+        :Guardar historial_quejas.txt;
+        :Registrar evento en system.log;
+    else (No)
+        :Mostrar error de comentario vacío;
+        :Registrar error en system.log;
+    endif
+
+elseif (5. Entrenar modelos)
+    :C++ ejecuta entrenar_modelo.py;
+    :Python lee dataset CSV;
+    :Python aplica TfidfVectorizer;
+    :Python entrena modelos con MultinomialNB;
+    :Guardar modelo_categoria.pkl;
+    :Guardar modelo_sentimiento.pkl;
+    :Guardar modelo_urgencia.pkl;
+    :Guardar modelo_area.pkl;
+    :Generar reporte_modelo.txt;
+    :Mostrar mensaje de entrenamiento finalizado;
+    :Registrar evento en system.log;
+
+elseif (6. Comparar reglas vs modelo)
+    :C++ ejecuta comparar_reglas_modelo.py;
+    :Python compara etiquetas reales, reglas y modelo;
+    :Calcular aciertos de reglas;
+    :Calcular aciertos del modelo;
+    :Generar reporte_comparacion.txt;
+    :Mostrar mensaje de comparación finalizada;
+    :Registrar evento en system.log;
+
+elseif (7. Salir)
+    :Cerrar sistema;
+    :Registrar cierre en system.log;
+    stop
+
+else (Opción inválida)
+    :Mostrar opción no válida;
+    :Registrar error en system.log;
+endif
+
+:Volver al menú principal;
+
+stop
+
+@enduml

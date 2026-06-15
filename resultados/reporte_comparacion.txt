@@ -1,0 +1,314 @@
+REPORTE DE COMPARACION: REGLAS VS MODELO
+========================================
+Total de comentarios evaluados: 50
+
+Aciertos reglas categoria: 41/50
+Aciertos reglas sentimiento: 32/50
+Aciertos reglas urgencia: 32/50
+Aciertos reglas area: 47/50
+
+Aciertos modelo categoria: 31/50
+Aciertos modelo sentimiento: 38/50
+Aciertos modelo urgencia: 42/50
+Aciertos modelo area: 43/50
+
+ID: 1
+Comentario: No hay agua desde ayer en mi barrio
+Real: Falta de agua | Negativo | Alta | Agua
+Reglas: Falta de agua | Negativo | Alta | Agua
+Modelo: Falta de agua | Negativo | Alta | Agua
+----------------------------------------
+ID: 2
+Comentario: Llevamos tres dias sin agua y nadie informa nada
+Real: Falta de agua | Negativo | Alta | Agua
+Reglas: Falta de agua | Negativo | Alta | Agua
+Modelo: Falta de agua | Negativo | Alta | Agua
+----------------------------------------
+ID: 3
+Comentario: El servicio de agua se corta todas las mañanas
+Real: Falta de agua | Negativo | Media | Agua
+Reglas: Falta de agua | Neutral | Baja | Agua
+Modelo: Falta de agua | Negativo | Media | Agua
+----------------------------------------
+ID: 4
+Comentario: Hoy no hubo agua en mi zona desde temprano
+Real: Falta de agua | Negativo | Media | Agua
+Reglas: Falta de agua | Neutral | Baja | Agua
+Modelo: Falta de agua | Negativo | Media | Agua
+----------------------------------------
+ID: 5
+Comentario: El agua llega muy poco tiempo durante el dia
+Real: Falta de agua | Negativo | Media | Agua
+Reglas: Baja presion de agua | Neutral | Baja | Agua
+Modelo: Falta de agua | Negativo | Baja | Agua
+----------------------------------------
+ID: 6
+Comentario: La presion del agua es muy baja en mi casa
+Real: Baja presion de agua | Negativo | Media | Agua
+Reglas: Baja presion de agua | Neutral | Baja | Agua
+Modelo: Baja presion de agua | Negativo | Media | Agua
+----------------------------------------
+ID: 7
+Comentario: El agua apenas sale del caño desde hace varios dias
+Real: Baja presion de agua | Negativo | Media | Agua
+Reglas: Baja presion de agua | Neutral | Alta | Agua
+Modelo: Falta de agua | Negativo | Media | Agua
+----------------------------------------
+ID: 8
+Comentario: La presion mejoro un poco esta semana
+Real: Baja presion de agua | Positivo | Baja | Agua
+Reglas: Otro problema | Positivo | Baja | Otro
+Modelo: Baja presion de agua | Negativo | Baja | Agua
+----------------------------------------
+ID: 9
+Comentario: Hay una fuga de agua en la esquina de la avenida
+Real: Fuga de agua | Negativo | Alta | Agua
+Reglas: Fuga de agua | Neutral | Alta | Agua
+Modelo: Fuga de agua | Negativo | Alta | Agua
+----------------------------------------
+ID: 10
+Comentario: Una tuberia esta rota y el agua se desperdicia todo el dia
+Real: Fuga de agua | Negativo | Alta | Agua
+Reglas: Fuga de agua | Neutral | Alta | Agua
+Modelo: Falta de agua | Negativo | Alta | Agua
+----------------------------------------
+ID: 11
+Comentario: El agua sale con mal olor en mi barrio
+Real: Agua contaminada | Negativo | Alta | Agua
+Reglas: Agua contaminada | Negativo | Alta | Agua
+Modelo: Falta de agua | Negativo | Alta | Agua
+----------------------------------------
+ID: 12
+Comentario: El agua sale turbia y no se puede consumir
+Real: Agua contaminada | Negativo | Alta | Agua
+Reglas: Agua contaminada | Negativo | Alta | Agua
+Modelo: Agua contaminada | Negativo | Alta | Agua
+----------------------------------------
+ID: 13
+Comentario: El microbus no respeta su ruta y deja pasajeros lejos
+Real: Microbus irregular | Negativo | Media | Transporte
+Reglas: Microbus irregular | Negativo | Media | Transporte
+Modelo: Falta de agua | Negativo | Alta | Agua
+----------------------------------------
+ID: 14
+Comentario: La combi cambia de ruta cuando quiere
+Real: Microbus irregular | Negativo | Media | Transporte
+Reglas: Microbus irregular | Neutral | Media | Transporte
+Modelo: Falta de agua | Negativo | Alta | Agua
+----------------------------------------
+ID: 15
+Comentario: Los microbuses pasan llenos y no se detienen
+Real: Microbus irregular | Negativo | Media | Transporte
+Reglas: No respeta paraderos | Neutral | Baja | Transporte
+Modelo: Microbus irregular | Negativo | Media | Transporte
+----------------------------------------
+ID: 16
+Comentario: El transporte publico esta demorando demasiado
+Real: Microbus irregular | Negativo | Media | Transporte
+Reglas: Microbus irregular | Negativo | Media | Transporte
+Modelo: Microbus irregular | Negativo | Media | Transporte
+----------------------------------------
+ID: 17
+Comentario: El conductor cobro mas de lo normal
+Real: Cobro excesivo | Negativo | Media | Transporte
+Reglas: Cobro excesivo | Positivo | Media | Transporte
+Modelo: Falta de agua | Negativo | Media | Transporte
+----------------------------------------
+ID: 18
+Comentario: Los transportistas estan cobrando pasaje abusivo
+Real: Cobro excesivo | Negativo | Alta | Transporte
+Reglas: Cobro excesivo | Negativo | Media | Transporte
+Modelo: Falta de agua | Negativo | Media | Transporte
+----------------------------------------
+ID: 19
+Comentario: Me cobraron doble pasaje sin explicacion
+Real: Cobro excesivo | Negativo | Media | Transporte
+Reglas: Cobro excesivo | Neutral | Baja | Transporte
+Modelo: Falta de agua | Negativo | Media | Transporte
+----------------------------------------
+ID: 20
+Comentario: El chofer trato mal a los pasajeros
+Real: Maltrato al pasajero | Negativo | Media | Transporte
+Reglas: Maltrato al pasajero | Negativo | Media | Transporte
+Modelo: Falta de agua | Negativo | Media | Agua
+----------------------------------------
+ID: 21
+Comentario: El cobrador grito a una señora dentro del microbus
+Real: Maltrato al pasajero | Negativo | Alta | Transporte
+Reglas: Maltrato al pasajero | Negativo | Media | Transporte
+Modelo: Falta de agua | Negativo | Alta | Transporte
+----------------------------------------
+ID: 22
+Comentario: El conductor no respeto los paraderos establecidos
+Real: No respeta paraderos | Negativo | Media | Transporte
+Reglas: No respeta paraderos | Negativo | Media | Transporte
+Modelo: Microbus irregular | Negativo | Media | Transporte
+----------------------------------------
+ID: 23
+Comentario: Los carros paran en cualquier lugar y generan desorden
+Real: No respeta paraderos | Negativo | Media | Transporte
+Reglas: No respeta paraderos | Neutral | Baja | Transporte
+Modelo: Falta de agua | Negativo | Media | Transporte
+----------------------------------------
+ID: 24
+Comentario: Hoy el transporte estuvo mas ordenado que otros dias
+Real: Microbus irregular | Positivo | Baja | Transporte
+Reglas: Microbus irregular | Positivo | Baja | Transporte
+Modelo: Microbus irregular | Negativo | Baja | Transporte
+----------------------------------------
+ID: 25
+Comentario: La basura esta acumulada en la esquina desde hace dias
+Real: Basura acumulada | Negativo | Alta | Limpieza
+Reglas: Basura acumulada | Negativo | Alta | Limpieza
+Modelo: Basura acumulada | Negativo | Alta | Limpieza
+----------------------------------------
+ID: 26
+Comentario: Hay bolsas de basura tiradas en la calle principal
+Real: Basura acumulada | Negativo | Alta | Limpieza
+Reglas: Basura acumulada | Negativo | Alta | Limpieza
+Modelo: Falta de agua | Negativo | Alta | Limpieza
+----------------------------------------
+ID: 27
+Comentario: La basura genera mal olor cerca del mercado
+Real: Basura acumulada | Negativo | Alta | Limpieza
+Reglas: Contaminacion en via publica | Negativo | Alta | Limpieza
+Modelo: Falta de agua | Negativo | Alta | Limpieza
+----------------------------------------
+ID: 28
+Comentario: Los vecinos dejan basura en la via publica
+Real: Basura acumulada | Negativo | Media | Limpieza
+Reglas: Contaminacion en via publica | Negativo | Media | Limpieza
+Modelo: Basura acumulada | Negativo | Media | Limpieza
+----------------------------------------
+ID: 29
+Comentario: El camion de basura no paso esta semana
+Real: Falta de recojo de basura | Negativo | Alta | Limpieza
+Reglas: Falta de recojo de basura | Negativo | Media | Limpieza
+Modelo: Falta de recojo de basura | Negativo | Alta | Limpieza
+----------------------------------------
+ID: 30
+Comentario: No recogen la basura desde hace varios dias
+Real: Falta de recojo de basura | Negativo | Alta | Limpieza
+Reglas: Falta de recojo de basura | Negativo | Alta | Limpieza
+Modelo: Falta de recojo de basura | Negativo | Alta | Limpieza
+----------------------------------------
+ID: 31
+Comentario: El recojo de basura llega muy tarde
+Real: Falta de recojo de basura | Negativo | Media | Limpieza
+Reglas: Falta de recojo de basura | Negativo | Media | Limpieza
+Modelo: Falta de recojo de basura | Negativo | Baja | Limpieza
+----------------------------------------
+ID: 32
+Comentario: Esta semana el recojo de basura fue puntual
+Real: Falta de recojo de basura | Positivo | Baja | Limpieza
+Reglas: Falta de recojo de basura | Positivo | Baja | Limpieza
+Modelo: Falta de recojo de basura | Negativo | Baja | Limpieza
+----------------------------------------
+ID: 33
+Comentario: Hay mucha contaminacion en la avenida por residuos
+Real: Contaminacion en via publica | Negativo | Media | Limpieza
+Reglas: Contaminacion en via publica | Neutral | Baja | Limpieza
+Modelo: Falta de agua | Negativo | Alta | Agua
+----------------------------------------
+ID: 34
+Comentario: La calle esta sucia y nadie limpia la zona
+Real: Contaminacion en via publica | Negativo | Media | Limpieza
+Reglas: Otro problema | Positivo | Baja | Otro
+Modelo: Contaminacion en via publica | Negativo | Media | Limpieza
+----------------------------------------
+ID: 35
+Comentario: Hay mal olor por basura acumulada cerca del colegio
+Real: Contaminacion en via publica | Negativo | Alta | Limpieza
+Reglas: Basura acumulada | Negativo | Alta | Limpieza
+Modelo: Contaminacion en via publica | Negativo | Alta | Limpieza
+----------------------------------------
+ID: 36
+Comentario: El parque esta limpio despues del mantenimiento
+Real: Contaminacion en via publica | Positivo | Baja | Limpieza
+Reglas: Otro problema | Positivo | Baja | Otro
+Modelo: Contaminacion en via publica | Negativo | Baja | Limpieza
+----------------------------------------
+ID: 37
+Comentario: Quisiera saber el horario de corte de agua
+Real: Falta de agua | Neutral | Baja | Agua
+Reglas: Falta de agua | Neutral | Baja | Agua
+Modelo: Falta de agua | Negativo | Baja | Agua
+----------------------------------------
+ID: 38
+Comentario: Alguien sabe cuando pasara el camion de basura
+Real: Falta de recojo de basura | Neutral | Baja | Limpieza
+Reglas: Falta de recojo de basura | Neutral | Baja | Limpieza
+Modelo: Falta de recojo de basura | Negativo | Alta | Limpieza
+----------------------------------------
+ID: 39
+Comentario: Consulta sobre las rutas de transporte en la ciudad
+Real: Microbus irregular | Neutral | Baja | Transporte
+Reglas: Microbus irregular | Neutral | Media | Transporte
+Modelo: Microbus irregular | Negativo | Baja | Transporte
+----------------------------------------
+ID: 40
+Comentario: Necesitamos informacion oficial sobre el servicio de agua
+Real: Falta de agua | Neutral | Media | Agua
+Reglas: Falta de agua | Neutral | Baja | Agua
+Modelo: Falta de agua | Negativo | Baja | Agua
+----------------------------------------
+ID: 41
+Comentario: El servicio de limpieza mejoro en mi zona
+Real: Falta de recojo de basura | Positivo | Baja | Limpieza
+Reglas: Falta de recojo de basura | Positivo | Baja | Limpieza
+Modelo: Falta de agua | Negativo | Baja | Agua
+----------------------------------------
+ID: 42
+Comentario: Gracias por arreglar la fuga de agua rapidamente
+Real: Fuga de agua | Positivo | Baja | Agua
+Reglas: Fuga de agua | Positivo | Alta | Agua
+Modelo: Fuga de agua | Negativo | Baja | Agua
+----------------------------------------
+ID: 43
+Comentario: La municipalidad deberia controlar mejor el transporte
+Real: Microbus irregular | Negativo | Media | Transporte
+Reglas: Microbus irregular | Neutral | Baja | Transporte
+Modelo: Microbus irregular | Negativo | Media | Transporte
+----------------------------------------
+ID: 44
+Comentario: La basura sigue tirada frente a las viviendas
+Real: Basura acumulada | Negativo | Alta | Limpieza
+Reglas: Basura acumulada | Negativo | Alta | Limpieza
+Modelo: Basura acumulada | Negativo | Alta | Limpieza
+----------------------------------------
+ID: 45
+Comentario: El agua se corta sin aviso y perjudica a todos
+Real: Falta de agua | Negativo | Alta | Agua
+Reglas: Falta de agua | Negativo | Media | Agua
+Modelo: Falta de agua | Negativo | Alta | Agua
+----------------------------------------
+ID: 46
+Comentario: El pasaje subio demasiado sin justificacion
+Real: Cobro excesivo | Negativo | Media | Transporte
+Reglas: Cobro excesivo | Neutral | Media | Transporte
+Modelo: Falta de agua | Negativo | Media | Agua
+----------------------------------------
+ID: 47
+Comentario: El agua llega limpia hoy
+Real: Agua contaminada | Positivo | Baja | Agua
+Reglas: Falta de agua | Positivo | Baja | Agua
+Modelo: Falta de agua | Negativo | Baja | Agua
+----------------------------------------
+ID: 48
+Comentario: El conductor manejo de forma peligrosa
+Real: Microbus irregular | Negativo | Alta | Transporte
+Reglas: Microbus irregular | Neutral | Alta | Transporte
+Modelo: Microbus irregular | Negativo | Alta | Transporte
+----------------------------------------
+ID: 49
+Comentario: Hay residuos en la pista y puede causar accidentes
+Real: Contaminacion en via publica | Negativo | Alta | Limpieza
+Reglas: Contaminacion en via publica | Negativo | Alta | Limpieza
+Modelo: Falta de agua | Negativo | Alta | Agua
+----------------------------------------
+ID: 50
+Comentario: El servicio de agua estuvo normal durante el dia
+Real: Falta de agua | Neutral | Baja | Agua
+Reglas: Falta de agua | Positivo | Baja | Agua
+Modelo: Falta de agua | Negativo | Baja | Agua
+----------------------------------------

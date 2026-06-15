@@ -1,0 +1,87 @@
+REPORTE DE ENTRENAMIENTO DE MODELOS SACQ
+========================================
+Total de registros leidos: 50
+Modelo usado: TfidfVectorizer + MultinomialNB
+
+========================================
+Modelo entrenado para: categoria
+Archivo generado: C:\Users\Vanskort\Desktop\SACQ_PROYECTO_FINAL\modelos\modelo_categoria.pkl
+Cantidad de datos usados: 50
+Datos de entrenamiento: 37
+Datos de prueba: 13
+Precision del modelo: 0.3077
+
+Reporte de clasificacion:
+                              precision    recall  f1-score   support
+
+            Basura acumulada       0.00      0.00      0.00         2
+              Cobro excesivo       0.00      0.00      0.00         2
+Contaminacion en via publica       0.00      0.00      0.00         2
+               Falta de agua       0.18      1.00      0.31         2
+   Falta de recojo de basura       1.00      1.00      1.00         2
+        Maltrato al pasajero       0.00      0.00      0.00         1
+          Microbus irregular       0.00      0.00      0.00         2
+
+                    accuracy                           0.31        13
+                   macro avg       0.17      0.29      0.19        13
+                weighted avg       0.18      0.31      0.20        13
+
+
+========================================
+Modelo entrenado para: sentimiento
+Archivo generado: C:\Users\Vanskort\Desktop\SACQ_PROYECTO_FINAL\modelos\modelo_sentimiento.pkl
+Cantidad de datos usados: 50
+Datos de entrenamiento: 37
+Datos de prueba: 13
+Precision del modelo: 0.8462
+
+Reporte de clasificacion:
+              precision    recall  f1-score   support
+
+    Negativo       0.85      1.00      0.92        11
+     Neutral       0.00      0.00      0.00         2
+
+    accuracy                           0.85        13
+   macro avg       0.42      0.50      0.46        13
+weighted avg       0.72      0.85      0.78        13
+
+
+========================================
+Modelo entrenado para: urgencia
+Archivo generado: C:\Users\Vanskort\Desktop\SACQ_PROYECTO_FINAL\modelos\modelo_urgencia.pkl
+Cantidad de datos usados: 50
+Datos de entrenamiento: 37
+Datos de prueba: 13
+Precision del modelo: 0.3846
+
+Reporte de clasificacion:
+              precision    recall  f1-score   support
+
+        Alta       0.43      0.75      0.55         4
+        Baja       0.00      0.00      0.00         1
+       Media       0.67      0.25      0.36         8
+
+    accuracy                           0.38        13
+   macro avg       0.37      0.33      0.30        13
+weighted avg       0.54      0.38      0.39        13
+
+
+========================================
+Modelo entrenado para: area
+Archivo generado: C:\Users\Vanskort\Desktop\SACQ_PROYECTO_FINAL\modelos\modelo_area.pkl
+Cantidad de datos usados: 50
+Datos de entrenamiento: 37
+Datos de prueba: 13
+Precision del modelo: 0.5385
+
+Reporte de clasificacion:
+              precision    recall  f1-score   support
+
+        Agua       0.25      1.00      0.40         2
+    Limpieza       1.00      0.67      0.80         6
+  Transporte       1.00      0.20      0.33         5
+
+    accuracy                           0.54        13
+   macro avg       0.75      0.62      0.51        13
+weighted avg       0.88      0.54      0.56        13
+

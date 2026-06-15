@@ -1,0 +1,420 @@
+REPORTE DE ANALISIS DE QUEJAS CIUDADANAS
+========================================
+
+RESUMEN GENERAL
+----------------
+Total de quejas analizadas: 50
+Area Agua: 17
+Area Transporte: 16
+Area Limpieza: 14
+Area Otro: 3
+Urgencia Alta: 16
+Urgencia Media: 14
+Urgencia Baja: 20
+Sentimiento Positivo: 10
+Sentimiento Neutral: 19
+Sentimiento Negativo: 21
+
+DETALLE DE QUEJAS ANALIZADAS
+-----------------------------
+
+ID: 1
+Comentario: No hay agua desde ayer en mi barrio
+Categoria: Falta de agua
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Agua
+Recomendacion: Priorizar revision del servicio de agua y registrar atencion inmediata.
+----------------------------------------
+ID: 2
+Comentario: Llevamos tres dias sin agua y nadie informa nada
+Categoria: Falta de agua
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Agua
+Recomendacion: Priorizar revision del servicio de agua y registrar atencion inmediata.
+----------------------------------------
+ID: 3
+Comentario: El servicio de agua se corta todas las mañanas
+Categoria: Falta de agua
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Agua
+Recomendacion: Registrar la queja y verificar el estado del servicio de agua.
+----------------------------------------
+ID: 4
+Comentario: Hoy no hubo agua en mi zona desde temprano
+Categoria: Falta de agua
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Agua
+Recomendacion: Registrar la queja y verificar el estado del servicio de agua.
+----------------------------------------
+ID: 5
+Comentario: El agua llega muy poco tiempo durante el dia
+Categoria: Baja presion de agua
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Agua
+Recomendacion: Registrar la queja y verificar el estado del servicio de agua.
+----------------------------------------
+ID: 6
+Comentario: La presion del agua es muy baja en mi casa
+Categoria: Baja presion de agua
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Agua
+Recomendacion: Registrar la queja y verificar el estado del servicio de agua.
+----------------------------------------
+ID: 7
+Comentario: El agua apenas sale del caño desde hace varios dias
+Categoria: Baja presion de agua
+Sentimiento: Neutral
+Urgencia: Alta
+Area: Agua
+Recomendacion: Priorizar revision del servicio de agua y registrar atencion inmediata.
+----------------------------------------
+ID: 8
+Comentario: La presion mejoro un poco esta semana
+Categoria: Otro problema
+Sentimiento: Positivo
+Urgencia: Baja
+Area: Otro
+Recomendacion: Registrar la queja y derivarla al area correspondiente.
+----------------------------------------
+ID: 9
+Comentario: Hay una fuga de agua en la esquina de la avenida
+Categoria: Fuga de agua
+Sentimiento: Neutral
+Urgencia: Alta
+Area: Agua
+Recomendacion: Priorizar revision del servicio de agua y registrar atencion inmediata.
+----------------------------------------
+ID: 10
+Comentario: Una tuberia esta rota y el agua se desperdicia todo el dia
+Categoria: Fuga de agua
+Sentimiento: Neutral
+Urgencia: Alta
+Area: Agua
+Recomendacion: Priorizar revision del servicio de agua y registrar atencion inmediata.
+----------------------------------------
+ID: 11
+Comentario: El agua sale con mal olor en mi barrio
+Categoria: Agua contaminada
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Agua
+Recomendacion: Priorizar revision del servicio de agua y registrar atencion inmediata.
+----------------------------------------
+ID: 12
+Comentario: El agua sale turbia y no se puede consumir
+Categoria: Agua contaminada
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Agua
+Recomendacion: Priorizar revision del servicio de agua y registrar atencion inmediata.
+----------------------------------------
+ID: 13
+Comentario: El microbus no respeta su ruta y deja pasajeros lejos
+Categoria: Microbus irregular
+Sentimiento: Negativo
+Urgencia: Media
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 14
+Comentario: La combi cambia de ruta cuando quiere
+Categoria: Microbus irregular
+Sentimiento: Neutral
+Urgencia: Media
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 15
+Comentario: Los microbuses pasan llenos y no se detienen
+Categoria: No respeta paraderos
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 16
+Comentario: El transporte publico esta demorando demasiado
+Categoria: Microbus irregular
+Sentimiento: Negativo
+Urgencia: Media
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 17
+Comentario: El conductor cobro mas de lo normal
+Categoria: Cobro excesivo
+Sentimiento: Positivo
+Urgencia: Media
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 18
+Comentario: Los transportistas estan cobrando pasaje abusivo
+Categoria: Cobro excesivo
+Sentimiento: Negativo
+Urgencia: Media
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 19
+Comentario: Me cobraron doble pasaje sin explicacion
+Categoria: Cobro excesivo
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 20
+Comentario: El chofer trato mal a los pasajeros
+Categoria: Maltrato al pasajero
+Sentimiento: Negativo
+Urgencia: Media
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 21
+Comentario: El cobrador grito a una señora dentro del microbus
+Categoria: Maltrato al pasajero
+Sentimiento: Negativo
+Urgencia: Media
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 22
+Comentario: El conductor no respeto los paraderos establecidos
+Categoria: No respeta paraderos
+Sentimiento: Negativo
+Urgencia: Media
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 23
+Comentario: Los carros paran en cualquier lugar y generan desorden
+Categoria: No respeta paraderos
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 24
+Comentario: Hoy el transporte estuvo mas ordenado que otros dias
+Categoria: Microbus irregular
+Sentimiento: Positivo
+Urgencia: Baja
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 25
+Comentario: La basura esta acumulada en la esquina desde hace dias
+Categoria: Basura acumulada
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Limpieza
+Recomendacion: Priorizar recojo o limpieza de la zona reportada.
+----------------------------------------
+ID: 26
+Comentario: Hay bolsas de basura tiradas en la calle principal
+Categoria: Basura acumulada
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Limpieza
+Recomendacion: Priorizar recojo o limpieza de la zona reportada.
+----------------------------------------
+ID: 27
+Comentario: La basura genera mal olor cerca del mercado
+Categoria: Contaminacion en via publica
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Limpieza
+Recomendacion: Priorizar recojo o limpieza de la zona reportada.
+----------------------------------------
+ID: 28
+Comentario: Los vecinos dejan basura en la via publica
+Categoria: Contaminacion en via publica
+Sentimiento: Negativo
+Urgencia: Media
+Area: Limpieza
+Recomendacion: Registrar la queja y programar revision del servicio de limpieza.
+----------------------------------------
+ID: 29
+Comentario: El camion de basura no paso esta semana
+Categoria: Falta de recojo de basura
+Sentimiento: Negativo
+Urgencia: Media
+Area: Limpieza
+Recomendacion: Registrar la queja y programar revision del servicio de limpieza.
+----------------------------------------
+ID: 30
+Comentario: No recogen la basura desde hace varios dias
+Categoria: Falta de recojo de basura
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Limpieza
+Recomendacion: Priorizar recojo o limpieza de la zona reportada.
+----------------------------------------
+ID: 31
+Comentario: El recojo de basura llega muy tarde
+Categoria: Falta de recojo de basura
+Sentimiento: Negativo
+Urgencia: Media
+Area: Limpieza
+Recomendacion: Registrar la queja y programar revision del servicio de limpieza.
+----------------------------------------
+ID: 32
+Comentario: Esta semana el recojo de basura fue puntual
+Categoria: Falta de recojo de basura
+Sentimiento: Positivo
+Urgencia: Baja
+Area: Limpieza
+Recomendacion: Registrar la queja y programar revision del servicio de limpieza.
+----------------------------------------
+ID: 33
+Comentario: Hay mucha contaminacion en la avenida por residuos
+Categoria: Contaminacion en via publica
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Limpieza
+Recomendacion: Registrar la queja y programar revision del servicio de limpieza.
+----------------------------------------
+ID: 34
+Comentario: La calle esta sucia y nadie limpia la zona
+Categoria: Otro problema
+Sentimiento: Positivo
+Urgencia: Baja
+Area: Otro
+Recomendacion: Registrar la queja y derivarla al area correspondiente.
+----------------------------------------
+ID: 35
+Comentario: Hay mal olor por basura acumulada cerca del colegio
+Categoria: Basura acumulada
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Limpieza
+Recomendacion: Priorizar recojo o limpieza de la zona reportada.
+----------------------------------------
+ID: 36
+Comentario: El parque esta limpio despues del mantenimiento
+Categoria: Otro problema
+Sentimiento: Positivo
+Urgencia: Baja
+Area: Otro
+Recomendacion: Registrar la queja y derivarla al area correspondiente.
+----------------------------------------
+ID: 37
+Comentario: Quisiera saber el horario de corte de agua
+Categoria: Falta de agua
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Agua
+Recomendacion: Registrar la queja y verificar el estado del servicio de agua.
+----------------------------------------
+ID: 38
+Comentario: Alguien sabe cuando pasara el camion de basura
+Categoria: Falta de recojo de basura
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Limpieza
+Recomendacion: Registrar la queja y programar revision del servicio de limpieza.
+----------------------------------------
+ID: 39
+Comentario: Consulta sobre las rutas de transporte en la ciudad
+Categoria: Microbus irregular
+Sentimiento: Neutral
+Urgencia: Media
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 40
+Comentario: Necesitamos informacion oficial sobre el servicio de agua
+Categoria: Falta de agua
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Agua
+Recomendacion: Registrar la queja y verificar el estado del servicio de agua.
+----------------------------------------
+ID: 41
+Comentario: El servicio de limpieza mejoro en mi zona
+Categoria: Falta de recojo de basura
+Sentimiento: Positivo
+Urgencia: Baja
+Area: Limpieza
+Recomendacion: Registrar la queja y programar revision del servicio de limpieza.
+----------------------------------------
+ID: 42
+Comentario: Gracias por arreglar la fuga de agua rapidamente
+Categoria: Fuga de agua
+Sentimiento: Positivo
+Urgencia: Alta
+Area: Agua
+Recomendacion: Priorizar revision del servicio de agua y registrar atencion inmediata.
+----------------------------------------
+ID: 43
+Comentario: La municipalidad deberia controlar mejor el transporte
+Categoria: Microbus irregular
+Sentimiento: Neutral
+Urgencia: Baja
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 44
+Comentario: La basura sigue tirada frente a las viviendas
+Categoria: Basura acumulada
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Limpieza
+Recomendacion: Priorizar recojo o limpieza de la zona reportada.
+----------------------------------------
+ID: 45
+Comentario: El agua se corta sin aviso y perjudica a todos
+Categoria: Falta de agua
+Sentimiento: Negativo
+Urgencia: Media
+Area: Agua
+Recomendacion: Registrar la queja y verificar el estado del servicio de agua.
+----------------------------------------
+ID: 46
+Comentario: El pasaje subio demasiado sin justificacion
+Categoria: Cobro excesivo
+Sentimiento: Neutral
+Urgencia: Media
+Area: Transporte
+Recomendacion: Registrar la queja y revisar el cumplimiento de rutas y tarifas.
+----------------------------------------
+ID: 47
+Comentario: El agua llega limpia hoy
+Categoria: Falta de agua
+Sentimiento: Positivo
+Urgencia: Baja
+Area: Agua
+Recomendacion: Registrar la queja y verificar el estado del servicio de agua.
+----------------------------------------
+ID: 48
+Comentario: El conductor manejo de forma peligrosa
+Categoria: Microbus irregular
+Sentimiento: Neutral
+Urgencia: Alta
+Area: Transporte
+Recomendacion: Derivar el caso al area de fiscalizacion de transporte.
+----------------------------------------
+ID: 49
+Comentario: Hay residuos en la pista y puede causar accidentes
+Categoria: Contaminacion en via publica
+Sentimiento: Negativo
+Urgencia: Alta
+Area: Limpieza
+Recomendacion: Priorizar recojo o limpieza de la zona reportada.
+----------------------------------------
+ID: 50
+Comentario: El servicio de agua estuvo normal durante el dia
+Categoria: Falta de agua
+Sentimiento: Positivo
+Urgencia: Baja
+Area: Agua
+Recomendacion: Registrar la queja y verificar el estado del servicio de agua.
+----------------------------------------

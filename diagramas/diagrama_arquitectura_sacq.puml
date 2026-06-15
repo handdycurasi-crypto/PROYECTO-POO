@@ -1,0 +1,86 @@
+@startuml
+
+title Diagrama de Arquitectura - Sistema SACQ
+
+skinparam shadowing false
+skinparam componentStyle rectangle
+skinparam linetype ortho
+
+' --- AJUSTES DE ESPACIADO AÑADIDOS PARA EVITAR SUPERPOSICIÓN ---
+skinparam nodesep 80
+skinparam ranksep 100
+' -----------------------------------------------------------------
+
+top to bottom direction
+
+actor Usuario
+
+package "Capa de aplicación C++" {
+    component "main.cpp / main.exe\nMenú principal" as Main
+    component "GestorQuejas\nClases y objetos" as Gestor
+    component "AdaptadorPython\nPuente C++ - Python" as Adaptador
+    component "Logger\nRegistro de eventos" as Logger
+}
+
+package "Capa de análisis Python" {
+    component "analizar_queja.py\nClasificación por reglas" as Reglas
+    component "analizar_modelo.py\nClasificación con Scikit-learn" as Modelo
+    component "analizar_csv.py\nAnálisis del dataset" as CSV
+    component "entrenar_modelo.py\nEntrenamiento de modelos" as Entrenamiento
+    component "comparar_reglas_modelo.py\nComparación reglas vs modelo" as Comparacion
+}
+
+database "Dataset CSV\nquejas_servicios_publicos.csv" as Dataset
+
+folder "Modelos entrenados" as Modelos {
+    artifact "modelo_categoria.pkl"
+    artifact "modelo_sentimiento.pkl"
+    artifact "modelo_urgencia.pkl"
+    artifact "modelo_area.pkl"
+}
+
+folder "Archivos de resultados" as Resultados {
+    artifact "entrada_python.txt"
+    artifact "salida_python.txt"
+    artifact "salida_modelo.txt"
+    artifact "historial_quejas.txt"
+    artifact "system.log"
+    artifact "reporte_csv.txt"
+    artifact "reporte_modelo.txt"
+    artifact "reporte_comparacion.txt"
+}
+
+Usuario --> Main : usa el menú\ne ingresa quejas
+
+Main --> Gestor : gestiona quejas
+Main --> Adaptador : solicita análisis
+Main --> Logger : registra eventos
+
+' Se alargaron estas flechas para dar más espacio a los textos largos
+Adaptador ---> Reglas : ejecuta análisis por reglas
+Adaptador ---> Modelo : ejecuta análisis con modelo
+Adaptador ---> CSV : ejecuta análisis CSV
+Adaptador ---> Entrenamiento : ejecuta entrenamiento
+Adaptador ---> Comparacion : ejecuta comparación
+
+Reglas --> Resultados : genera salida por reglas
+Modelo --> Modelos : carga modelos .pkl
+Modelo --> Resultados : genera salida del modelo
+
+CSV --> Dataset : lee quejas
+CSV --> Resultados : genera reporte CSV
+
+Entrenamiento --> Dataset : entrena con datos
+Entrenamiento --> Modelos : guarda modelos
+Entrenamiento --> Resultados : genera reporte de entrenamiento
+
+Comparacion --> Dataset : lee etiquetas reales
+Comparacion --> Reglas : compara reglas
+Comparacion --> Modelo : compara modelo
+' Se alargó esta flecha para evitar cruces con los bordes
+Comparacion ---> Resultados : genera reporte de comparación
+
+Gestor ---> Resultados : guarda historial
+Logger ---> Resultados : guarda system.log
+
+@enduml

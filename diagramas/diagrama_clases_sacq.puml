@@ -1,0 +1,103 @@
+@startuml
+
+title Diagrama de Clases UML - Sistema SACQ
+
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam linetype ortho
+
+class Logger {
+    - archivoLog: ofstream
+    + Logger(rutaArchivo: string)
+    + log(mensaje: string): void
+}
+
+class ResultadoAnalisis {
+    - categoria: string
+    - sentimiento: string
+    - urgencia: string
+    - area: string
+    - recomendacion: string
+    + ResultadoAnalisis()
+    + ResultadoAnalisis(c: string, s: string, u: string, a: string, r: string)
+    + getCategoria(): string
+    + getSentimiento(): string
+    + getUrgencia(): string
+    + getArea(): string
+    + getRecomendacion(): string
+    + mostrar(): void
+}
+
+class Queja {
+    - id: int
+    - comentario: string
+    - resultado: ResultadoAnalisis
+    + Queja(idQueja: int, textoQueja: string)
+    + getId(): int
+    + getComentario(): string
+    + getResultado(): ResultadoAnalisis
+    + setResultado(nuevoResultado: ResultadoAnalisis): void
+    + mostrar(): void
+}
+
+class AdaptadorPython {
+    - logger: Logger
+    + AdaptadorPython(log: Logger)
+    + guardarEntrada(comentario: string): void
+    + leerSalidaReglas(): string
+    + leerSalidaModelo(): string
+    + ejecutarAnalisisReglas(comentario: string): string
+    + ejecutarAnalisisModelo(comentario: string): string
+    + ejecutarAnalisisCSV(): void
+    + ejecutarEntrenamientoModelos(): void
+    + ejecutarComparacionReglasModelo(): void
+}
+
+abstract class Clasificador {
+    + analizar(comentario: string): ResultadoAnalisis
+    + getNombreMetodo(): string
+}
+
+class ClasificadorPythonReglas {
+    - adaptador: AdaptadorPython
+    - separar(texto: string, separador: char): vector<string>
+    + ClasificadorPythonReglas(a: AdaptadorPython)
+    + analizar(comentario: string): ResultadoAnalisis
+    + getNombreMetodo(): string
+}
+
+class ClasificadorPythonModelo {
+    - adaptador: AdaptadorPython
+    - separar(texto: string, separador: char): vector<string>
+    + ClasificadorPythonModelo(a: AdaptadorPython)
+    + analizar(comentario: string): ResultadoAnalisis
+    + getNombreMetodo(): string
+}
+
+class GestorQuejas {
+    - quejas: vector<Queja>
+    - clasificadorReglas: Clasificador
+    - clasificadorModelo: Clasificador
+    - logger: Logger
+    + GestorQuejas(reglas: Clasificador, modelo: Clasificador, log: Logger)
+    + validarComentario(comentario: string): void
+    + registrarQuejaReglas(): void
+    + registrarQuejaModelo(): void
+    + registrarQuejaConClasificador(clasificadorUsado: Clasificador): void
+    + mostrarHistorial(): void
+    + guardarHistorial(queja: Queja, metodo: string): void
+}
+
+Clasificador <|-- ClasificadorPythonReglas
+Clasificador <|-- ClasificadorPythonModelo
+
+Queja *-- ResultadoAnalisis
+GestorQuejas o-- Queja
+GestorQuejas --> Clasificador
+GestorQuejas --> Logger
+
+AdaptadorPython --> Logger
+ClasificadorPythonReglas --> AdaptadorPython
+ClasificadorPythonModelo --> AdaptadorPython
+
+@enduml
